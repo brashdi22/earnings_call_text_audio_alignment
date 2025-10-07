@@ -1,0 +1,10 @@
+numpy
+pandas
+tqdm
+torch
+torchaudio
+transformers
+pymupdf
+whisperx
+Levenshtein
+nltk
